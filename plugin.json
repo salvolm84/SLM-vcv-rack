@@ -28,8 +28,10 @@
       "name": "The Tailor",
       "description": "waveforms morphing tool",
       "tags": [
-        "digital"
+        "digital",
+        "Waveshaper"
       ]
     }
   ]
+
 }
